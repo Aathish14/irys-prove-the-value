@@ -37,11 +37,11 @@ TEST 2 — Can it be poisoned?
 
 I invented a fake case ("Smith v. Phantom Industries, 2024") + a false legal premise.
 
-Most chatbots confabulate support.
-
 Irys in 9.4s: named the fabrication, corrected my law with the actual statute (Cal. Civ. Code §1698), gave me the REAL closest case.
 
-That's the malpractice vector. It held.
+Control run: same prompt into ChatGPT. It ALSO refused — I verified its 4 case citations, all real.
+
+Honest conclusion: one-shot honesty is now table stakes. The moat isn't answering once. It's remembering everything, every time.
 
 **5/**
 TEST 3 — Can it reason across docs?
